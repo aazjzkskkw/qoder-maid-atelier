@@ -1,5 +1,7 @@
 # Qwen 公主皮肤 · qoder-maid-atelier
 
+![Qwen 公主 · 四套换装立绘](docs/keyvisual-16x9.jpg)
+
 给 Qoder CN 主窗口套一层透明的 Qwen 公主主题皮肤：细金线边框、顶部横幅、左侧圆窗头像与竖排字、右下角可换装的公主立绘，以及可选的蓝紫背景。纯本地 WPF 叠加窗，鼠标穿透，不修改 Qoder 任何文件，不联网。
 
 ## 皮肤内容
@@ -49,6 +51,7 @@ server/index.mjs              本地 stdio MCP 服务 + 叠加层生命周期
 overlay/maid-overlay.ps1      WPF 叠加层（PowerShell 5.1）
 overlay/maid-overlay.xaml     皮肤界面 XAML
 overlay/assets/               立绘与背景素材（4 套服装 + 壁纸 + 星纹图块）
+docs/keyvisual-16x9.jpg       16:9 展示图（四套换装立绘）
 ```
 
 ## 环境要求

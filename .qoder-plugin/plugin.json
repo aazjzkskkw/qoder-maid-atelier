@@ -1,0 +1,20 @@
+{
+  "name": "qoder-maid-atelier",
+  "displayName": "Qwen 公主皮肤",
+  "version": "0.1.0",
+  "description": "Overlay skin for the Qoder main window: thin gold frame, top banner, icon-rail medallion with a Qwen princess avatar and vertical lettering, and a bottom-right Qwen princess standee that cycles four outfits (hanfu, lolita, yukata, maid) via a click-through switch button; optional lavender backdrop (tint gradient, star pattern, corner sparkles, full wallpaper). Shown only while Qoder is the foreground window, fully click-through, never modifies Qoder files.",
+  "descriptionZh": "Qoder 主窗口叠加皮肤：细金线边框、顶部横幅、左侧圆窗头像与竖排「QWEN公主」、右下角 Qwen 公主立绘（汉服 / 洛丽塔 / 浴衣 / 女仆四套服装，点「换」按钮循环切换）；可选蓝紫薄纱渐变、星纹底纹、四角星芒与全幅壁纸背景。仅在 Qoder 为前台窗口时显示，全程鼠标穿透，不修改 Qoder 文件。",
+  "author": {
+    "name": "qoder-maid-atelier"
+  },
+  "license": "MIT",
+  "keywords": [
+    "qoder-plugin",
+    "skin",
+    "overlay",
+    "desktop-pet",
+    "qwen"
+  ],
+  "commands": "./commands/",
+  "skills": "./skills/"
+}
